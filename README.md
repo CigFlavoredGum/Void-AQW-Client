@@ -75,7 +75,7 @@ player's folder, if there is one. That folder is left as it was.
 Void AQW Client is a modified build of Ruffle (MIT / Apache-2.0), based on skua-mugetsu, and is
 licensed under the **GPL-3.0** ([LICENSE](LICENSE)). Third-party licenses are in
 [LICENSES](LICENSES). The source required by the GPL is attached to each release as
-`Void-AQW-Client-source.zip`.
+`Void-AQW-Client_source.zip`.
 
 ## Disclaimer
 
